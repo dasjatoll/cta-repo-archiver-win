@@ -1,0 +1,41 @@
+﻿=== Repo Archiver  |  mode: Serious  |  root: C:\RepoArchive  |  repos: 39  |  run: 20261217-085752 | dry=False ===
+[08:57:53] SKIP git.gtahub.st/TrustNo1/Darner              unchanged
+[08:58:00] SKIP git.gtahub.st/ByBogdy/victory-bogdy        unchanged
+[08:58:04] SKIP git.gtahub.st/larp-more-better/larp-more-better unchanged
+[08:58:08] SKIP git.gtahub.st/MrEikka/jaxe                 unchanged
+[08:58:14] SKIP git.gtahub.st/zslayerhq/ZSlayerHQ-ALFRED   unchanged
+[08:58:19] SKIP git.gtahub.st/recklessfish/CNF-Larp        unchanged
+[08:58:24] SKIP git.gtahub.st/github/trustno1-coder--VIctory-NVIDIA unchanged
+[08:58:30] SKIP git.gtahub.st/github/codec-d--cool_fox     unchanged
+[08:58:35] SKIP git.gtahub.st/github/Belobug--VIctory-Belobug-AMD unchanged
+[08:58:39] SKIP git.gtahub.st/github/readmet3xt-lab--foxhound unchanged
+[08:58:47] SKIP git.gtahub.st/github/TaynanGT--Vice-Tay    unchanged
+[08:58:56] SKIP git.gtahub.st/github/ReTerryDavis--ReVIctory unchanged
+[08:59:04] SKIP git.gtahub.st/github/avatarmanz--VIctory-7900XTX unchanged
+[08:59:10] SKIP git.gtahub.st/github/fxceless--blackbebec  unchanged
+[08:59:16] SKIP git.gtahub.st/github/SandBar-developer--VIctory-SandBar unchanged
+[08:59:19] SKIP git.gtahub.st/github/lepotane--VIctory-leonida unchanged
+[08:59:23] SKIP git.gtahub.st/github/VGLALALA--ReVictory-RDNA3 unchanged
+[08:59:27] SKIP git.gtahub.st/github/tshadofr--Leila       unchanged
+[09:02:34] FEHL github.com/iceboerg00/larp-amd             Error - git error
+[09:02:38] SKIP github.com/skuza-oss/vodka                 unchanged
+[09:02:46] OK   github.com/VGLALALA/vodka-rdna             20,4 MB (snap-20261217-090245.7z, gc 0s)
+[09:03:53] FEHL github.com/VGLALALA/ReVictory-RDNA3        Error - git error
+[09:03:56] SKIP github.com/recompdev/tequila               unchanged
+[09:04:04] SKIP github.com/ka1qux/clancy-larp              unchanged
+[09:04:10] SKIP github.com/shadder6/SHADDER                unchanged
+[09:07:50] FEHL github.com/ByBogdy/victory-bogdy           Error - git error
+[09:07:59] FEHL github.com/ReTerryDavis/ReVIctory          Error - git error
+[09:08:03] SKIP github.com/MahanYTT/VIctory-MA             unchanged
+[09:08:10] SKIP github.com/larpxiaohu/victory-xiaohu       unchanged
+[09:08:18] FEHL github.com/gamingwithhomie/larp            Error - git error
+[09:08:25] SKIP github.com/0Arbor0/Arbor-mix               unchanged
+[09:08:34] FEHL github.com/larpcity/larp                   Error - git error
+[09:08:38] SKIP github.com/monte-alt/vesper                unchanged
+[09:08:45] SKIP github.com/dazacode/vilauncher             unchanged
+[09:08:53] SKIP github.com/motherforge/mothercore          unchanged
+[09:08:58] SKIP github.com/tshadofr/Leila                  unchanged
+[09:09:03] WARN git.larpcity.xyz/larpcity/larpcity-neo     submodules present (not archived)
+[09:09:03] SKIP git.larpcity.xyz/larpcity/larpcity-neo     unchanged
+[09:09:11] SKIP git.larpcity.xyz/larpcity/larp             unchanged
+[09:09:18] FEHL oceanport.site/SpaYco/OceanDrive           Auth - auth failed - check credential helper

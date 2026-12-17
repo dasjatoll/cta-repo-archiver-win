@@ -1,0 +1,16 @@
+﻿=== Repo Archiver  |  mode: Serious  |  root: C:\RepoArchive  |  repos: 10  |  run: 20261217-083730 | dry=False ===
+[08:37:31] FEHL git.gtahub.st/iceboerg00/larp-amd          Auth - auth failed - check credential helper
+[08:37:42] OK   git.gtahub.st/TrustNo1/Darner              56,0 MB (snap-20261217-083739.7z, gc 0s)
+[08:37:51] OK   git.gtahub.st/ByBogdy/victory-bogdy        27,8 MB (snap-20261217-083750.7z, gc 0s)
+[08:38:08] OK   git.gtahub.st/larp-more-better/larp-more-better 184,3 MB (snap-20261217-083758.7z, gc 1s)
+[08:38:15] OK   git.gtahub.st/MrEikka/jaxe                 32,7 MB (snap-20261217-083813.7z, gc 0s)
+[08:38:26] OK   github.com/skuza-oss/vodka                 123,5 MB (snap-20261217-083820.7z, gc 1s)
+[08:38:26] WARN github.com/skuza-oss/vodka                 releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:38:34] OK   github.com/VGLALALA/vodka-rdna             20,3 MB (snap-20261217-083833.7z, gc 0s)
+[08:38:34] WARN github.com/VGLALALA/vodka-rdna             releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:38:40] OK   github.com/recompdev/tequila               15,1 MB (snap-20261217-083839.7z, gc 0s)
+[08:38:40] WARN github.com/recompdev/tequila               releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:38:46] OK   github.com/ka1qux/clancy-larp              44,1 MB (snap-20261217-083844.7z, gc 0s)
+[08:38:46] WARN github.com/ka1qux/clancy-larp              releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:38:54] OK   github.com/shadder6/SHADDER                12,9 MB (snap-20261217-083853.7z, gc 0s)
+[08:38:54] WARN github.com/shadder6/SHADDER                releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.

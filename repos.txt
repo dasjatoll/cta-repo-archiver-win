@@ -1,0 +1,49 @@
+# === Gitea git.gtahub.st - DMCA-critical, archived first ===
+https://git.gtahub.st/TrustNo1/Darner
+https://git.gtahub.st/ByBogdy/victory-bogdy
+https://git.gtahub.st/larp-more-better/larp-more-better
+https://git.gtahub.st/MrEikka/jaxe
+https://git.gtahub.st/zslayerhq/ZSlayerHQ-ALFRED
+https://git.gtahub.st/recklessfish/CNF-Larp
+
+# === git.gtahub.st/github/* (gtahub mirrors of GitHub repos) ===
+https://git.gtahub.st/github/trustno1-coder--VIctory-NVIDIA
+https://git.gtahub.st/github/codec-d--cool_fox
+https://git.gtahub.st/github/Belobug--VIctory-Belobug-AMD
+https://git.gtahub.st/github/readmet3xt-lab--foxhound
+https://git.gtahub.st/github/TaynanGT--Vice-Tay
+https://git.gtahub.st/github/ReTerryDavis--ReVIctory
+https://git.gtahub.st/github/avatarmanz--VIctory-7900XTX
+https://git.gtahub.st/github/fxceless--blackbebec
+https://git.gtahub.st/github/SandBar-developer--VIctory-SandBar
+https://git.gtahub.st/github/lepotane--VIctory-leonida
+https://git.gtahub.st/github/VGLALALA--ReVictory-RDNA3
+https://git.gtahub.st/github/tshadofr--Leila
+
+# === GitHub ===
+https://github.com/iceboerg00/larp-amd
+https://github.com/skuza-oss/vodka
+https://github.com/VGLALALA/vodka-rdna
+https://github.com/VGLALALA/ReVictory-RDNA3
+https://github.com/recompdev/tequila
+https://github.com/ka1qux/clancy-larp
+https://github.com/shadder6/SHADDER
+https://github.com/ByBogdy/victory-bogdy
+https://github.com/ReTerryDavis/ReVIctory
+https://github.com/MahanYTT/VIctory-MA
+https://github.com/larpxiaohu/victory-xiaohu
+https://github.com/gamingwithhomie/larp
+https://github.com/0Arbor0/Arbor-mix
+https://github.com/larpcity/larp
+https://github.com/monte-alt/vesper
+https://github.com/dazacode/vilauncher
+https://github.com/motherforge/mothercore
+https://github.com/tshadofr/Leila
+
+# === Other hosts ===
+https://git.larpcity.xyz/larpcity/larpcity-neo
+https://git.larpcity.xyz/larpcity/larp
+https://oceanport.site/SpaYco/OceanDrive
+
+# TODO: Gimzzy V4.8 - owner missing, add URL and uncomment
+# https://git.gtahub.st/OWNER/Gimzzy

@@ -1,0 +1,49 @@
+﻿=== Repo Archiver  |  mode: Serious  |  root: C:\RepoArchive  |  repos: 39  |  run: 20261217-084550 | dry=False ===
+[08:45:51] SKIP git.gtahub.st/TrustNo1/Darner              unchanged
+[08:45:56] SKIP git.gtahub.st/ByBogdy/victory-bogdy        unchanged
+[08:46:03] SKIP git.gtahub.st/larp-more-better/larp-more-better unchanged
+[08:46:07] SKIP git.gtahub.st/MrEikka/jaxe                 unchanged
+[08:47:11] OK   git.gtahub.st/zslayerhq/ZSlayerHQ-ALFRED   392,7 MB (snap-20261217-084654.7z, gc 1s)
+[08:47:16] OK   git.gtahub.st/recklessfish/CNF-Larp        8,2 MB (snap-20261217-084716.7z, gc 0s)
+[08:47:56] OK   git.gtahub.st/github/trustno1-coder--VIctory-NVIDIA 202,0 MB (snap-20261217-084743.7z, gc 1s)
+[08:48:03] OK   git.gtahub.st/github/codec-d--cool_fox     3,1 MB (snap-20261217-084803.7z, gc 0s)
+[08:48:12] OK   git.gtahub.st/github/Belobug--VIctory-Belobug-AMD 9,5 MB (snap-20261217-084812.7z, gc 0s)
+[08:48:29] OK   git.gtahub.st/github/readmet3xt-lab--foxhound 48,8 MB (snap-20261217-084826.7z, gc 0s)
+[08:48:42] OK   git.gtahub.st/github/TaynanGT--Vice-Tay    23,9 MB (snap-20261217-084840.7z, gc 0s)
+[08:49:45] OK   git.gtahub.st/github/ReTerryDavis--ReVIctory 126,3 MB (snap-20261217-084938.7z, gc 1s)
+[08:49:56] OK   git.gtahub.st/github/avatarmanz--VIctory-7900XTX 5,9 MB (snap-20261217-084955.7z, gc 0s)
+[08:50:05] OK   git.gtahub.st/github/fxceless--blackbebec  2,5 MB (snap-20261217-085005.7z, gc 0s)
+[08:50:20] OK   git.gtahub.st/github/SandBar-developer--VIctory-SandBar 24,3 MB (snap-20261217-085019.7z, gc 0s)
+[08:50:30] OK   git.gtahub.st/github/lepotane--VIctory-leonida 3,3 MB (snap-20261217-085029.7z, gc 0s)
+[08:51:00] OK   git.gtahub.st/github/VGLALALA--ReVictory-RDNA3 136,3 MB (snap-20261217-085054.7z, gc 1s)
+[08:51:09] OK   git.gtahub.st/github/tshadofr--Leila       9,1 MB (snap-20261217-085109.7z, gc 0s)
+[08:51:33] FEHL github.com/iceboerg00/larp-amd             Auth - auth failed - check credential helper
+[08:51:46] OK   github.com/skuza-oss/vodka                 125,3 MB (snap-20261217-085140.7z, gc 1s) (-1 old)
+[08:51:46] WARN github.com/skuza-oss/vodka                 releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:51:52] SKIP github.com/VGLALALA/vodka-rdna             unchanged
+[08:52:01] FEHL github.com/VGLALALA/ReVictory-RDNA3        Auth - auth failed - check credential helper
+[08:52:05] SKIP github.com/recompdev/tequila               unchanged
+[08:52:09] SKIP github.com/ka1qux/clancy-larp              unchanged
+[08:52:17] SKIP github.com/shadder6/SHADDER                unchanged
+[08:52:28] FEHL github.com/ByBogdy/victory-bogdy           Error - git error
+[08:52:38] FEHL github.com/ReTerryDavis/ReVIctory          Auth - auth failed - check credential helper
+[08:52:55] OK   github.com/MahanYTT/VIctory-MA             55,1 MB (snap-20261217-085252.7z, gc 0s)
+[08:52:55] WARN github.com/MahanYTT/VIctory-MA             releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:53:06] OK   github.com/larpxiaohu/victory-xiaohu       27,5 MB (snap-20261217-085305.7z, gc 0s)
+[08:53:06] WARN github.com/larpxiaohu/victory-xiaohu       releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:53:19] FEHL github.com/gamingwithhomie/larp            Auth - auth failed - check credential helper
+[08:53:26] OK   github.com/0Arbor0/Arbor-mix               3,0 MB (snap-20261217-085326.7z, gc 0s)
+[08:53:26] WARN github.com/0Arbor0/Arbor-mix               releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:53:37] FEHL github.com/larpcity/larp                   Auth - auth failed - check credential helper
+[08:53:45] OK   github.com/monte-alt/vesper                4,7 MB (snap-20261217-085345.7z, gc 0s)
+[08:53:45] WARN github.com/monte-alt/vesper                releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:54:13] OK   github.com/dazacode/vilauncher             124,1 MB (snap-20261217-085405.7z, gc 1s)
+[08:54:13] WARN github.com/dazacode/vilauncher             releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:54:19] OK   github.com/motherforge/mothercore          10,5 MB (snap-20261217-085419.7z, gc 0s)
+[08:54:19] WARN github.com/motherforge/mothercore          releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:54:26] OK   github.com/tshadofr/Leila                  7,8 MB (snap-20261217-085425.7z, gc 0s)
+[08:54:26] WARN github.com/tshadofr/Leila                  releases API: Die Verbindung mit dem Remoteserver kann nicht hergestellt werden.
+[08:54:44] WARN git.larpcity.xyz/larpcity/larpcity-neo     submodules present (not archived)
+[08:54:46] OK   git.larpcity.xyz/larpcity/larpcity-neo     47,0 MB (snap-20261217-085444.7z, gc 0s)
+[08:55:29] OK   git.larpcity.xyz/larpcity/larp             97,7 MB (snap-20261217-085522.7z, gc 1s)
+[08:55:34] FEHL oceanport.site/SpaYco/OceanDrive           Auth - auth failed - check credential helper
